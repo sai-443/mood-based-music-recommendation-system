@@ -1,0 +1,11 @@
+C:\Users\User\OneDrive\Desktop\FINAL_YEAR PROJECT\Music Based Recommendation System\Music Based Recommendation System\run1.py
+
+1. Open VS Code
+2. Then open project folder
+3. click terminal -> new terminal > from powershell change it to command prompt.
+4. music\Scripts\activate
+5. streamlit run run1.py
+
+
+Live Webcam Detection - Vit Model
+Image Upload Detection - Deepface 
